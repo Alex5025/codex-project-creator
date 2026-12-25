@@ -1,0 +1,91 @@
+[agents]
+enabled = true
+
+# 以本倉庫內的實體角色檔啟用。任務分工與授權範圍見 AGENTS.md。
+# 核心角色
+# 規劃專案、服務與模組命名。
+[agents.naming_reviewer]
+config_file = "global-agents/naming-reviewer.toml"
+
+# 規劃目錄、共用檔案與 Git 追蹤範圍。
+[agents.layout_reviewer]
+config_file = "global-agents/layout-reviewer.toml"
+
+# 空白與指定母版專案均由此角色建置。根目錄和專案代理設定由主代理維護。
+[agents.initial_agent]
+config_file = "global-agents/initial-agent.toml"
+
+# 規劃驗收範圍並核對測試證據。
+[agents.testing_reviewer]
+config_file = "global-agents/testing-reviewer.toml"
+
+# 依專案需求調用
+# 有 HTTP API 時審查介面契約。
+[agents.api_reviewer]
+config_file = "global-agents/api-reviewer.toml"
+
+# 涉及授權、外部輸入、敏感資料或依賴安全時審查。
+[agents.security_reviewer]
+config_file = "global-agents/security-reviewer.toml"
+
+# 開發 Apple 平台應用時審查程式與發佈方式。
+[agents.apple_app_reviewer]
+config_file = "global-agents/apple-app-reviewer.toml"
+
+# 涉及 Apple 平台權限、沙盒或 Keychain 時審查。
+[agents.apple_security_reviewer]
+config_file = "global-agents/apple-security-reviewer.toml"
+
+# 有資料庫遷移或回填時審查。
+[agents.migrations_reviewer]
+config_file = "global-agents/migrations-reviewer.toml"
+
+# 涉及交易、併發或跨資源一致性時審查。
+[agents.transactions_reviewer]
+config_file = "global-agents/transactions-reviewer.toml"
+
+# 採用 Docker 或 Compose 時審查。
+[agents.docker_reviewer]
+config_file = "global-agents/docker-reviewer.toml"
+
+# 規劃 Git 分支、提交或合併流程時審查。
+[agents.git_reviewer]
+config_file = "global-agents/git-reviewer.toml"
+
+# 設定格式化、Lint 或 Git Hooks 時審查。
+[agents.lint_reviewer]
+config_file = "global-agents/lint-reviewer.toml"
+
+# 設計自動建置、測試或部署流程時審查。
+[agents.ci_cd_reviewer]
+config_file = "global-agents/ci-cd-reviewer.toml"
+
+# 設計錯誤處理、日誌、監控或告警時審查。
+[agents.observability_reviewer]
+config_file = "global-agents/observability-reviewer.toml"
+
+# 需要本機發佈預演或回滾驗證時審查。
+[agents.release_rehearsal_reviewer]
+config_file = "global-agents/release-rehearsal-reviewer.toml"
+
+# 附加角色需另行指定用途及授權，連線與工具由使用者自行提供。
+[agents.apple_calendar]
+config_file = "global-agents/apple-calendar.toml"
+
+[agents.apple_notes]
+config_file = "global-agents/apple-notes.toml"
+
+[agents.apple_reminders]
+config_file = "global-agents/apple-reminders.toml"
+
+[agents.english_correction]
+config_file = "global-agents/english-correction.toml"
+
+[agents.english_learning]
+config_file = "global-agents/english-learning.toml"
+
+[agents.google_calendar]
+config_file = "global-agents/google-calendar.toml"
+
+[agents.notion_manager]
+config_file = "global-agents/notion-manager.toml"
