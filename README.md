@@ -8,7 +8,7 @@
 2. 在 GitHub 的 Code 選單複製倉庫 URL，在終端機執行下列指令。第一個檢查只讀取檔案，不啟動 Codex。
 
 ```sh
-git clone "<從 Code 複製的倉庫 URL>" codex-project-creator
+git clone "https://github.com/Alex5025/codex-project-creator.git" codex-project-creator
 cd codex-project-creator
 python3 scripts/check-project-agents.py . --files-only
 python3 scripts/enable-agents.py --list
